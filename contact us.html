@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us — Sindhu Archive</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600;700&family=Spectral:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+  <style>
+    :root{
+      --accent: #b8860b;
+      --paper: #f6efe6;
+    }
+    body{ font-family: Inter, sans-serif; }
+    .serif{ font-family:"Playfair Display", serif; }
+  </style>
+</head>
+
+<body class="bg-[#f8f3ea] text-[#2b241f]">
+
+<!-- ################################################################################ -->
+<!-- ############################ HEADER (SAME AS HOME) ############################# -->
+<!-- ################################################################################ -->
+
+<header class="w-full border-b border-[#d9d2c1] bg-[#f8f3ea] text-[#6b4c2a]">
+
+  <!-- TOP BAR -->
+  <div class="w-full bg-[#4c4a40] text-[#e8e4d9] text-base py-2 px-1">
+  
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+    <!-- LEFT SIDE -->
+    <div class="font-medium tracking-wide flex gap-2">
+
+  <!-- IIT Indore Link -->
+  <a href="https://www.iiti.ac.in/"
+     target="_blank"
+     class="relative group cursor-pointer outline-none focus:outline-none focus:ring-0">
+     
+    IIT Indore
+    <span class="absolute left-0 -bottom-0.5 w-0 h-[2px] bg-[#b8860b]
+                 group-hover:w-full transition-all duration-300"></span>
+  </a>
+
+  <span>|</span>
+
+  <!-- Digital Humanities Lab Link -->
+  <a href="https://dhlab.profiles.iiti.ac.in/"
+     target="_blank"
+     class="relative group cursor-pointer outline-none focus:outline-none focus:ring-0">
+     
+     Digital Humanities and Publishing Studies Research Group
+    <span class="absolute left-0 -bottom-0.5 w-0 h-[2px] bg-[#b8860b]
+                 group-hover:w-full transition-all duration-300"></span>
+  </a>
+
+</div>
+
+
+    <!-- RIGHT SIDE LANGUAGE SELECTOR -->
+    <div>
+      <select id="customTranslateSelect" 
+  class="bg-white text-black px-2 py-[2px] rounded border border-gray-300 text-xs h-7">
+  <option value="">Select Language</option>
+</select>
+
+    </div>
+
+  </div>
+</div>
+
+  <!-- MAIN HEADER -->
+  <div class="max-w-7xl mx-auto px-4 py-8 flex items-center justify-between">
+
+    <!-- LEFT TITLE LOGO -->
+    <div class="h-20 w-80 flex items-center">
+      <img src="Logo1.png" class="w-72 object-contain">
+    </div>
+
+    <!-- RIGHT LOGO -->
+    <a href="https://www.iiti.ac.in/" target="_blank" class="focus:outline-none">
+  <img src="IITI_Logo.png"
+       class="h-32 w-auto object-contain cursor-pointer"
+       alt="IITI Logo">
+</a>
+  </div>
+
+ <!-- NAVBAR -->
+<nav class="w-full bg-[#eee8dc] border-t border-[#d9d2c1]">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <div class="flex items-center justify-between py-3">
+
+      <!-- LEFT SIDE (equal width as right side) -->
+      <div class="w-1/3"></div>
+
+      <!-- CENTER MENU (perfectly centered) -->
+      <ul class="flex items-center justify-center gap-10 
+                 text-[18px] text-[#6b4f2a] font-semibold flex-1">
+
+        <li>
+          <a href="index.html" class="relative group">
+            Home
+            <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+            group-hover:w-full transition-all duration-300"></span>
+          </a>
+        </li>
+
+        <li>
+          <a href="audio book.html" class="relative group">
+            Collection
+            <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+            group-hover:w-full transition-all duration-300"></span>
+          </a>
+        </li>
+
+      <li class="relative group">
+
+  <button class="flex items-center gap-2 relative">
+    People
+    <i class="fa fa-chevron-down text-sm transition duration-300 group-hover:rotate-180"></i>
+
+    <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+      group-hover:w-full transition-all duration-300"></span>
+  </button>
+
+  <!-- DROPDOWN MENU -->
+  <ul class="absolute hidden group-hover:block bg-[#eee8dc] text-[#6b4f2a]
+      shadow-lg rounded-lg py-3 w-52 top-8 left-1/2 -translate-x-1/2 z-50">
+
+    <li>
+      <a href="core-team.html"
+         class="block px-4 py-2 hover:bg-[#e3d6c2] transition">
+        Core Team
+      </a>
+    </li>
+
+    <li>
+      <a href="technical-team.html"
+         class="block px-4 py-2 hover:bg-[#e3d6c2] transition">
+        Technical Team
+      </a>
+    </li>
+
+    <li>
+      <a href="expert-readers.html"
+         class="block px-4 py-2 hover:bg-[#e3d6c2] transition">
+        Expert Readers
+      </a>
+    </li>
+
+  </ul>
+
+</li>
+  
+
+        <li>
+  <a href="about.html" class="relative group whitespace-nowrap">
+    About Us
+    <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+    group-hover:w-full transition-all duration-300"></span>
+  </a>
+</li>
+      </ul>
+
+      <!-- RIGHT SIDE (equal width as left) -->
+      <div class="flex items-center justify-end gap-4 w-1/3">
+
+        <!-- BIGGER SEARCH BAR -->
+        <div class="hidden md:flex items-center bg-white border border-[#c8bda7] 
+                    rounded-full overflow-hidden shadow-sm h-10">
+          <input 
+              type="text" 
+              placeholder="Search..."
+              class="px-4 text-sm text-[#6b6b6b] bg-white outline-none h-full w-56">
+          <button class="bg-[#a88653] hover:bg-[#937446] text-white px-5 h-full text-sm font-medium">
+            <i class="fa fa-search"></i>
+          </button>
+        </div>
+
+        <!-- MENU ICON -->
+        <button id="menuToggle" class="text-[#b48a54] text-3xl hover:text-[#866438] transition">
+          <i class="fa fa-bars"></i>
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- MOBILE MENU DROPDOWN -->
+<div id="mobileMenu" 
+     class="hidden border-t border-[#d6c7a9] p-5 transition-all duration-300 overflow-hidden
+            bg-[url('https://www.transparenttextures.com/patterns/old-wall.png')]
+            bg-repeat bg-[length:300px_300px] shadow-xl
+            text-[#3a2e21] font-[Spectral] text-[18px] leading-[1.55] tracking-wide">
+
+    <a href="mission.html" class="block py-2 font-semibold hover:text-[#b8860b] transition">
+        Mission
+    </a>
+
+    <a href="audio book.html" class="block py-2 font-semibold hover:text-[#b8860b] transition">
+        Browse Collection
+    </a>
+
+    <div class="mt-2">
+        <button id="joinUsBtn" 
+                class="flex items-center justify-between w-full py-2 font-semibold hover:text-[#b8860b] transition">
+            Join Us
+            <i id="joinArrow" class="fa fa-chevron-down text-sm transition-all"></i>
+        </button>
+
+        <div id="joinDropdown" class="hidden ml-4 mt-1 text-[17px]">
+            <a href="join us.html" class="block py-1 hover:text-[#b8860b] transition">Contribute as a Reader</a>
+            <a href="join us.html" class="block py-1 hover:text-[#b8860b] transition">Contribute as a Book</a>
+        </div>
+    </div>
+
+    <a href="#contact" class="block py-2 mt-2 font-semibold hover:text-[#b8860b] transition">
+        Contact Us
+    </a>
+</div>
+
+
+
+
+<script>
+  const menuToggle = document.getElementById("menuToggle");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  const joinBtn = document.getElementById("joinUsBtn");
+  const joinDropdown = document.getElementById("joinDropdown");
+  const joinArrow = document.getElementById("joinArrow");
+
+  // Toggle main menu
+  menuToggle.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  // Toggle Join Us dropdown
+  joinBtn.addEventListener("click", () => {
+    joinDropdown.classList.toggle("hidden");
+    joinArrow.classList.toggle("rotate-180");
+  });
+</script>
+</header>
+
+
+<!-- ################################################################################ -->
+<!-- ############################ HERO IMAGE SECTION ################################ -->
+<!-- ################################################################################ -->
+
+<section class="w-full relative">
+
+  <!-- Background Image -->
+  <img src="top-section image/collection-book image.jpg"
+       class="w-full h-[300px] sm:h-[380px] md:h-[450px] lg:h-[520px] object-cover">
+
+  <!-- Center Text -->
+  <div class="absolute inset-0 flex items-center justify-center">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white drop-shadow-xl">
+      Contact Us
+    </h1>
+  </div>
+
+</section>
+
+
+
+<!-- ################################################################################ -->
+<!-- ############################ CONTACT INFORMATION ############################### -->
+<!-- ################################################################################ -->
+
+<section class="max-w-7xl mx-auto px-6 py-14">
+
+  <h2 class="serif text-3xl font-semibold mb-6">Get in Touch</h2>
+
+  <div class="grid md:grid-cols-2 gap-10">
+
+    <!-- Details -->
+    <div class="space-y-6">
+
+      <div class="flex gap-4">
+        <i class="fas fa-map-marker-alt text-2xl text-[#b8860b]"></i>
+        <p>POD-1C, Department of Humanities & Social Sciences,<br> IIT Indore, Simrol, Madhya 453552</p>
+      </div>
+
+      <div class="flex gap-4">
+        <i class="fas fa-envelope text-2xl text-[#b8860b]"></i>
+        <p>sindhu@iiti.ac.in</p>
+      </div>
+
+      <div class="flex gap-4">
+        <i class="fas fa-phone text-2xl text-[#b8860b]"></i>
+        <p>+91 731 660 3000</p>
+      </div>
+
+    </div>
+
+
+    <!-- Contact Form (Email Connected) -->
+    <div class="bg-white rounded-xl p-8 shadow border border-[#e0d4bf]">
+
+      <h3 class="serif text-xl font-semibold mb-4">Send a Message</h3>
+
+      <form action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST" class="space-y-4">
+
+        <input type="hidden" name="_captcha" value="false">
+
+        <div>
+          <label>Name</label>
+          <input type="text" name="name"
+                 class="w-full px-4 py-2 border rounded bg-[#fffdf8]">
+        </div>
+
+        <div>
+          <label>Email</label>
+          <input type="email" name="email"
+                 class="w-full px-4 py-2 border rounded bg-[#fffdf8]">
+        </div>
+
+        <div>
+          <label>Message</label>
+          <textarea name="message" rows="5"
+                    class="w-full px-4 py-2 border rounded bg-[#fffdf8]"></textarea>
+        </div>
+
+        <button class="bg-[#2b241f] text-white px-6 py-3 rounded w-full">
+          Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- ################################################################################ -->
+<!-- ################################ GOOGLE MAP ################################### -->
+<!-- ################################################################################ -->
+
+<section class="max-w-7xl mx-auto px-6 pb-20">
+  <h2 class="serif text-3xl font-semibold mb-6">Location</h2>
+
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3764.722477921406!2d75.91960667508549!3d22.521820235103802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962ff8f7e3ad831%3A0x3e0fdc3b2a49db93!2sPod%20C%20-%20IIT%20Indore!5e0!3m2!1sen!2sin!4v1708853299001"
+    width="100%"
+    height="450"
+    style="border:0;"
+    allowfullscreen
+    loading="lazy"
+  ></iframe>
+</section>
+
+
+
+
+<!-- ################################################################################ -->
+<!-- ############################ FOOTER (SAME AS HOME) ############################# -->
+<!-- ################################################################################ -->
+
+<!-- SAME FOOTER PASTED BELOW -->
+
+
+<!-- FOOTER -->
+<footer class="relative bg-[#2c1810] text-[#f5f5dc] pt-12 pb-8"
+        style="background-image: url('parchment_texture.jpg'); background-size: cover; background-repeat: no-repeat; background-attachment: fixed;">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+
+      <!-- 1. Project Logo + Description -->
+      <div class="flex flex-col items-center sm:items-start text-center sm:text-left">
+        <img src="Logo1.png" alt="Sindhu Logo" class="w-52 h-auto mb-2"> <!-- Logo big, height auto -->
+
+        <p class="text-[#d9c8b0] mt-1 leading-tight">
+  Dedicated to preserving and promoting Sindhi language and literature through digital audio preservation.
+</p>
+
+        <div class="flex space-x-4 text-xl">
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- 2. Quick Links -->
+<div>
+  <h3 class="text-white text-lg lg:text-xl font-serif font-semibold mb-3">Quick Links</h3>
+  <ul class="space-y-2 font-serif text-base lg:text-lg">
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="about.html" class="hover:text-[#daa520] transition duration-300">About Project</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="audio book.html" class="hover:text-[#daa520] transition duration-300">Featured Books</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="audio book.html" class="hover:text-[#daa520] transition duration-300">Browse Archive</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="people.html" class="hover:text-[#daa520] transition duration-300">Contributors</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="#" class="hover:text-[#daa520] transition duration-300">FAQ</a>
+    </li>
+  </ul>
+</div>
+
+
+      <!-- 3. Contact Us -->
+      <div>
+        <h3 class="text-white text-lg lg:text-xl font-serif font-semibold mb-3">Contact Us</h3>
+        <ul class="space-y-3 font-serif text-base lg:text-lg leading-relaxed text-[#d9c8b0]">
+          <!-- Location -->
+          <li class="flex items-start gap-3 group hover:text-[#daa520] transition duration-300">
+            <i class="fas fa-map-marker-alt mt-1 text-[#daa520] group-hover:scale-110 transition-transform duration-300"></i>
+            <span class="group-hover:font-medium transition duration-300">
+              Department of Humanities, IIT Indore, Khandwa Road, Simrol, Indore 453552, INDIA
+            </span>
+          </li>
+          <!-- Phone -->
+          <li class="flex items-center gap-3 group hover:text-[#daa520] transition duration-300">
+            <i class="fas fa-phone-alt text-[#daa520] group-hover:scale-110 transition-transform duration-300"></i>
+            <span class="group-hover:font-medium transition duration-300">+91 731 660 3000</span>
+          </li>
+          <!-- Email -->
+          <li class="flex items-center gap-3 group hover:text-[#daa520] transition duration-300">
+            <i class="fas fa-envelope text-[#daa520] group-hover:scale-110 transition-transform duration-300"></i>
+            <span class="group-hover:font-medium transition duration-300">sindhu@iiti.ac.in</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 4. Supported By + Funded By -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left gap-4">
+        <div class="flex flex-wrap gap-4 items-center justify-center lg:justify-start">
+          <a href="https://www.iiti.ac.in/" target="_blank">
+            <img src="IITI_Logo.png" class="h-24 hover:scale-110 transition-transform duration-300">
+          </a>
+          <a href="https://www.sindhology.org/" target="_blank">
+            <img src="IIS_Logo.png" class="bg-white rounded-full p-2 w-24 h-24 hover:scale-110 transition-transform duration-300">
+          </a>
+        </div>
+        <div class="mt-3 w-full">
+          <h3 class="text-white text-lg lg:text-xl font-serif font-semibold mb-1">Funded By</h3>
+          <a href="https://dst.gov.in/" target="_blank">
+            <img src="dst-logo1.jpg" class="h-24 hover:scale-110 transition-transform duration-300 mx-auto lg:mx-0">
+          </a>
+        </div>
+      </div>
+
+    </div> <!-- GRID END -->
+
+    <div class="text-center text-sm lg:text-base py-4 border-t border-[#3a2b22] font-sans">
+      © 2025 Sindhi Archive. All rights reserved — Designed with care at IIT Indore.
+    </div>
+
+  </div>
+</footer>
+
+<!-- GOOGLE TRANSLATE (hidden real dropdown) -->
+<div id="google_translate_element" style="visibility:hidden; height:0;"></div>
+
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+      {pageLanguage: 'en'},
+      'google_translate_element'
+    );
+  }
+</script>
+
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<script>
+function loadLanguages() {
+    const googleSelect = document.querySelector(".goog-te-combo");
+    const customSelect = document.getElementById("customTranslateSelect");
+
+    if (!googleSelect) {
+        setTimeout(loadLanguages, 500);
+        return;
+    }
+
+    googleSelect.querySelectorAll("option").forEach(opt => {
+        let o = document.createElement("option");
+        o.value = opt.value;
+        o.textContent = opt.textContent;
+        customSelect.appendChild(o);
+    });
+
+    customSelect.addEventListener("change", () => {
+        googleSelect.value = customSelect.value;
+        googleSelect.dispatchEvent(new Event("change"));
+    });
+}
+
+loadLanguages();
+</script>
+
+</body>
+</html>

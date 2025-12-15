@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our People - Sindhu Archive</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Spectral:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+
+  body {
+    background-color: #fdf8f3;
+    font-family: 'Roboto', sans-serif;
+    color: #4b3b2a;
+  }
+
+  /* PAGE HEADINGS */
+  h2 {
+    font-family: 'Merriweather', serif;
+    color: #3a2a1a;
+    font-size: 32px;
+    font-weight: 700;
+  }
+
+  /* CARD STYLING - SAME AS ORIGINAL */
+  .card {
+    background-color: #fffaf3;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #e1d7c0;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(140,110,70,0.25);
+  }
+
+  /* CORE TEAM IMAGES */
+  .core-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #d3c2a0;
+    object-fit: cover;
+    margin-bottom: 12px;
+  }
+
+  /* EXPERT IMAGES */
+  .expert-img {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    border: 2px solid #d3c2a0;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+
+  
+
+  /* ICON COLOR */
+  .icon-link {
+    margin: 0 6px;
+    color: #805d36;
+    transition: color .2s;
+  }
+
+  .icon-link:hover {
+    color: #b88c52;
+  }
+
+  .section-heading-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2.5rem;
+  }
+
+  .section-heading {
+    position: relative;
+    font-family: 'Merriweather', serif;
+    font-size: 2rem;  /* approx 32px */
+    font-weight: 700;
+    color: #3a2a1a;
+    padding-bottom: 0.75rem;
+    text-align: center;
+  }
+
+  .section-heading::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 90px;
+    height: 3px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #b8860b, #d9b66d);
+    opacity: 0.9;
+  }
+
+  /* NAMES – Dr. Nirmala, Vandana, Rohit, etc. */
+  .name-text {
+    font-family: 'Merriweather', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #8a6b3c;
+    margin-bottom: 6px;
+  }
+
+  /* ROLES – Principal Investigator, Research Associate, etc. */
+  .role-text {
+    font-family: 'Merriweather', serif;
+    font-size: 16px;
+    font-style: italic;
+    color: #6b5844;
+    margin-bottom: 10px;
+  }
+
+  /* DESCRIPTION – paragraph niche wala text */
+  .desc-text {
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    color: #4b3b2a;
+    line-height: 1.55;
+    margin-bottom: 10px;
+  }
+
+  /* ICON LINKS */
+  .icon-link {
+    margin: 0 6px;
+    color: #805d36;
+    transition: color .2s;
+  }
+  .icon-link:hover {
+    color: #b88c52;
+  }
+
+
+  /* IMAGE BORDER HOVER EFFECT */
+.card:hover .core-img,
+.card:hover .expert-img {
+  border-color: #b8860b !important;   /* hover color */
+  box-shadow: 0 0 12px rgba(184, 134, 11, 0.6);
+  transition: all 0.3s ease-in-out;
+}
+
+.core-img,
+.expert-img {
+  transition: all 0.3s ease-in-out;
+}
+
+
+/* FINAL NAME FONT – CLEAN & NATURAL */
+.people-name {
+  font-family: 'Spectral', serif;
+  font-size: 21px;
+  font-weight: 600;     /* not too bold */
+  color: #5a4633;       /* SAME colour – unchanged */
+  line-height: 1.35;
+  letter-spacing: 0.2px;
+  margin-bottom: 4px;
+}
+
+
+
+.people-role {
+  font-family: 'Spectral', serif;
+  font-size: 15px;
+  font-style: italic;
+  color: #6b5844;
+  letter-spacing: 0.3px;
+}
+
+</style>
+
+</head>
+<body class="text-[#2a2520] bg-[#fbf6ef]">
+
+<!-- HEADER (Same as home.html) -->
+<header class="w-full border-b border-[#d9d2c1] bg-[#f8f3ea] text-[#6b4c2a]">
+
+  <!-- TOP BAR -->
+  <div class="w-full bg-[#4c4a40] text-[#e8e4d9] text-base py-2 px-1">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="font-medium tracking-wide flex gap-2">
+
+        <a href="https://www.iiti.ac.in/" target="_blank" class="relative group">
+          IIT Indore
+          <span class="absolute left-0 -bottom-0.5 w-0 h-[2px] bg-[#b8860b]
+            group-hover:w-full transition-all duration-300"></span>
+        </a>
+
+        <span>|</span>
+
+        <a href="https://dhlab.profiles.iiti.ac.in/" target="_blank" class="relative group">
+          Digital Humanities and Publishing Studies Research Group
+          <span class="absolute left-0 -bottom-0.5 w-0 h-[2px] bg-[#b8860b]
+            group-hover:w-full transition-all duration-300"></span>
+        </a>
+
+      </div>
+
+      <div>
+        <select id="customTranslateSelect" class="bg-white text-black px-2 py-[2px] rounded border border-gray-300 text-xs h-7">
+          <option value="">Select Language</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN HEADER -->
+  <div class="max-w-7xl mx-auto px-4 py-8 flex items-center justify-between">
+
+    <div class="h-20 w-80 flex items-center">
+      <img src="Logo1.png" class="w-72 object-contain">
+    </div>
+
+    <a href="https://www.iiti.ac.in/" target="_blank">
+      <img src="IITI_Logo.png" class="h-32 object-contain cursor-pointer">
+    </a>
+
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="w-full bg-[#eee8dc] border-t border-[#d9d2c1]">
+    <div class="max-w-7xl mx-auto px-4">
+
+      <div class="flex items-center justify-between py-2">
+
+        <div class="w-1/3"></div>
+
+        <ul class="flex items-center justify-center gap-10 text-[18px] text-[#6b4f2a] font-semibold flex-1">
+
+          <li>
+            <a href="index.html" class="relative group">
+              Home
+              <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+    group-hover:w-full transition-all duration-300"></span>
+            </a>
+          </li>
+
+          <li>
+            <a href="audio book.html" class="relative group">
+              Collection
+             <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+    group-hover:w-full transition-all duration-300"></span>
+            </a>
+          </li>
+
+          <li class="relative group">
+
+            <button class="flex items-center gap-2 relative  text-[#b8860b]">
+              People
+              <i class="fa fa-chevron-down text-sm group-hover:rotate-180 transition"></i>
+              <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+    group-hover:w-full transition-all duration-300"></span>
+            </button>
+
+            <ul class="absolute hidden group-hover:block bg-[#eee8dc] text-[#6b4f2a]
+                shadow-lg rounded-lg py-3 w-52 top-8 left-1/2 -translate-x-1/2 z-50">
+
+              <li><a href="people.html" class="block px-4 py-2 hover:bg-[#e3d6c2]">Core Team</a></li>
+              <li><a href="people.html" class="block px-4 py-2 hover:bg-[#e3d6c2]">Technical Team</a></li>
+              <li><a href="people.html" class="block px-4 py-2 hover:bg-[#e3d6c2]">Expert Readers</a></li>
+
+            </ul>
+          </li>
+
+          <li>
+  <a href="about.html" class="relative group whitespace-nowrap">
+    About Us
+    <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+    group-hover:w-full transition-all duration-300"></span>
+  </a>
+</li>
+
+
+        </ul>
+
+        <!-- RIGHT -->
+        <div class="flex items-center justify-end gap-4 w-1/3">
+
+          <!-- Search -->
+          <div class="hidden md:flex items-center bg-white border border-[#c8bda7]
+                          rounded-full overflow-hidden shadow-sm h-10">
+            <input type="text" placeholder="Search..."
+                   class="px-4 text-sm text-[#6b6b6b] bg-white outline-none h-full w-56">
+            <button class="bg-[#a88653] hover:bg-[#937446] text-white px-5 h-full text-sm">
+              <i class="fa fa-search"></i>
+            </button>
+          </div>
+
+          <button id="menuToggle" class="text-[#b48a54] text-3xl">
+            <i class="fa fa-bars"></i>
+          </button>
+
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+
+ <!-- MOBILE MENU DROPDOWN -->
+<div id="mobileMenu" 
+     class="hidden border-t border-[#d6c7a9] p-5 bg-[url('https://www.transparenttextures.com/patterns/old-wall.png')] 
+            bg-repeat bg-[length:300px_300px] shadow-xl text-[#3a2e21] font-[Spectral] text-[18px] leading-[1.55] tracking-wide">
+
+    <a href="mission.html" class="block py-2 font-semibold hover:text-[#b8860b] transition">
+        Mission
+    </a>
+
+    <a href="audio book.html" class="block py-2 font-semibold hover:text-[#b8860b] transition">
+        Browse Collection
+    </a>
+
+    <!-- JOIN US DROPDOWN -->
+    <div class="mt-2">
+        <div id="joinUsBtn"
+             class="flex items-center justify-between w-full py-2 font-semibold hover:text-[#b8860b] transition cursor-pointer select-none">
+            Join Us
+            <i id="joinArrow" class="fa fa-chevron-down text-sm transition-all"></i>
+        </div>
+
+        <div id="joinDropdown" 
+             class="hidden ml-4 mt-1 text-[17px] transition-all duration-300 ease-in-out max-h-0 overflow-hidden">
+            <a href="join us.html" class="block py-1 hover:text-[#b8860b] transition">Contribute as a Reader</a>
+            <a href="join us.html" class="block py-1 hover:text-[#b8860b] transition">Contribute as a Book</a>
+        </div>
+    </div>
+
+    <a href="contact us.html" class="block py-2 mt-2 font-semibold hover:text-[#b8860b] transition">
+        Contact Us
+    </a>
+</div>
+
+</header>
+
+
+
+
+<main class="py-16">
+  <div class="max-w-7xl mx-auto px-4">
+
+   <!-- Core Team -->
+<div class="section-heading-wrap">
+  <h2 class="section-heading">Core Team</h2>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-16">
+
+  <!-- Member 1 -->
+  <div class="card bg-white shadow-md rounded-2xl p-8 text-center border border-gray-200">
+    <img src="nirmala_menon_pic.jpg" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+    <h4 class="people-name">Dr. Nirmala Menon</h4>
+    <p class="people-role">Principal Investigator</p>
+
+    <p class="text-sm text-gray-700 mt-3">
+      
+    </p>
+
+    <div class="flex justify-center gap-4 mt-4 text-[#805d36]">
+      <a href="mailto:nmenoa@iiti.ac.in" ><i class="fas fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/professor-dr-nirmala-menon"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+
+  <!-- Member 2 -->
+  <div class="card bg-white shadow-md rounded-2xl p-8 text-center border border-gray-200">
+    <img src="vandana_maam_ pic.jpg" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+    <h4 class="people-name">Vandana Govindani</h4>
+    <p class="people-role">
+  Research Associate
+</p>
+
+    <p class="text-sm text-gray-700 mt-3">
+      
+    </p>
+
+    <div class="flex justify-center gap-4 mt-4 text-[#805d36]">
+      <a href="mailto:vandana.govindani@gmail.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/vandana-govindani-55b296144"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+
+  <!-- Member 3 -->
+  <div class="card bg-white shadow-md rounded-2xl p-8 text-center border border-gray-200">
+    <img src="sahib_bajani_img.jpg" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+    <h4 class="people-name">Sahib Bijani</h4>
+    <p class="people-role">Co-Principal Investigator</p>
+
+    <p class="text-sm text-gray-700 mt-3">
+      
+    </p>
+
+    <div class="flex justify-center gap-4 mt-4 text-[#805d36]">
+      <a href="mailto:sahibbijani@yahoo.in"><i class="fas fa-envelope"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+
+  <!-- Member 4 -->
+  <div class="card bg-white shadow-md rounded-2xl p-8 text-center border border-gray-200">
+    <img src="priyanka_maam_img.jpg" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+    <h4 class="people-name">Dr. Priyanka Tripathi</h4>
+    <p class="people-role">Co-Principal Investigator</p>
+
+    <p class="text-sm text-gray-700 mt-3">
+      
+    </p>
+
+    <div class="flex justify-center gap-4 mt-4 text-[#805d36]">
+      <a href="mailto:priyankatripathi@iitp.ac.in"><i class="fas fa-envelope"></i></a>
+      <a href="https://in.linkedin.com/in/priyanka-tripathi-b799247b"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+
+</div>
+
+
+    
+<!-- Technical Programmer -->
+<div class="section-heading-wrap">
+  <h2 class="section-heading">Technical Programmer</h2>
+</div>
+<div class="flex justify-center mb-16">
+  <div class="bg-white shadow-xl rounded-2xl p-10 border border-gray-200 w-[460px] text-center">
+
+    <img src="team/contributor1.jpg"
+         class="w-40 h-40 rounded-full mx-auto mb-6 object-cover border-2 border-gray-300" />
+
+    <h4 class="people-name">
+      Rohit Mishra
+    </h4>
+
+    <p class="people-role">
+      Software Developer
+    </p>
+
+    <p class="text-gray-700 leading-relaxed text-[15px]">
+      
+    </p>
+
+    <div class="flex justify-center gap-3 mt-5 text-[#805d36]">
+      <a href="mailto:rohitmishra83052@gmail.com" class="cursor-pointer">
+        <i class="fas fa-envelope text-xl"></i>
+      </a>
+      <a href="https://in.linkedin.com/in/rohit-mishra-525983204" target="_blank" class="cursor-pointer">
+        <i class="fab fa-linkedin text-xl"></i>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+
+
+            
+    <!-- Expert Readers -->
+    <div class="section-heading-wrap">
+  <h2 class="section-heading">Expert Readers</h2>
+</div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+      <div class="card">
+        <img src="team/expert1.jpg" alt="Ashok Chanchlani" class="expert-img">
+        <h5 class="font-medium text-[#8a6b3c]">Ashok Chanchlani</h5>
+      </div>
+      <div class="card">
+        <img src="team/expert2.jpg" alt="Sunita Mohnani" class="expert-img">
+        <h5 class="font-medium text-[#8a6b3c]">Sunita Mohnani</h5>
+      </div>
+      <div class="card">
+        <img src="team/expert3.jpg" alt="Mukesh Tilokani" class="expert-img">
+        <h5 class="font-medium text-[#8a6b3c]">Mukesh Tilokani</h5>
+      </div>
+      <div class="card">
+        <img src="team/expert4.jpg" alt="Kaladhar Mutwa" class="expert-img">
+        <h5 class="font-medium text-[#8a6b3c]">Kaladhar Mutwa</h5>
+      </div>
+      <div class="card">
+        <img src="team/expert5.jpg" alt="Kiran Paryani" class="expert-img">
+        <h5 class="font-medium text-[#8a6b3c]">Kiran Paryani</h5>
+      </div>
+      <div class="card">
+        <img src="sahib_bajani_img.jpg" alt="Sahib Bijani" class="expert-img">
+        <h5 class="font-medium text-[#8a6b3c]">Sahib Bijani</h5>
+      </div>
+      <div class="card">
+        <img src="team/expert7.jpg" alt="Roshni Rohra" class="expert-img">
+        <h5 class="font-medium text-[#8a6b3c]">Roshni Rohra</h5>
+      </div>
+      <div class="card">
+        <img src="team/expert8.jpg" alt="Behari Chhabriya" class="expert-img">
+        <h5 class="font-medium text-[#8a6b3c]">Behari Chhabriya</h5>
+      </div>
+      <div class="card">
+        <img src="team/expert9.jpg" alt="Dwarka Prasad Sharma" class="expert-img">
+        <h5 class="font-medium text-[#8a6b3c]">Dwarka Prasad Sharma</h5>
+      </div>
+      <div class="card">
+        <img src="team/expert10.jpg" alt="Nirmaldas Gurbuxani" class="expert-img">
+        <h5 class="font-medium text-[#8a6b3c]">Nirmaldas Gurbuxani</h5>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="relative bg-[#2c1810] text-[#f5f5dc] pt-12 pb-8"
+        style="background-image: url('parchment_texture.jpg'); background-size: cover; background-repeat: no-repeat; background-attachment: fixed;">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+
+      <!-- 1. Project Logo + Description -->
+      <div class="flex flex-col items-center sm:items-start text-center sm:text-left">
+        <img src="Logo1.png" alt="Sindhu Logo" class="w-52 h-auto mb-2"> <!-- Logo big, height auto -->
+
+        <p class="text-[#d9c8b0] mt-1 leading-tight">
+  Dedicated to preserving and promoting Sindhi language and literature through digital audio preservation.
+</p>
+
+        <div class="flex space-x-4 text-xl">
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- 2. Quick Links -->
+<div>
+  <h3 class="text-white text-lg lg:text-xl font-serif font-semibold mb-3">Quick Links</h3>
+  <ul class="space-y-2 font-serif text-base lg:text-lg">
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="about.html" class="hover:text-[#daa520] transition duration-300">About Project</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="audio book.html" class="hover:text-[#daa520] transition duration-300">Featured Books</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="audio book.html" class="hover:text-[#daa520] transition duration-300">Browse Archive</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="people.html" class="hover:text-[#daa520] transition duration-300">Contributors</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="#" class="hover:text-[#daa520] transition duration-300">FAQ</a>
+    </li>
+  </ul>
+</div>
+
+
+      <!-- 3. Contact Us -->
+      <div>
+        <h3 class="text-white text-lg lg:text-xl font-serif font-semibold mb-3">Contact Us</h3>
+        <ul class="space-y-3 font-serif text-base lg:text-lg leading-relaxed text-[#d9c8b0]">
+          <!-- Location -->
+          <li class="flex items-start gap-3 group hover:text-[#daa520] transition duration-300">
+            <i class="fas fa-map-marker-alt mt-1 text-[#daa520] group-hover:scale-110 transition-transform duration-300"></i>
+            <span class="group-hover:font-medium transition duration-300">
+              Department of Humanities, IIT Indore, Khandwa Road, Simrol, Indore 453552, INDIA
+            </span>
+          </li>
+          <!-- Phone -->
+          <li class="flex items-center gap-3 group hover:text-[#daa520] transition duration-300">
+            <i class="fas fa-phone-alt text-[#daa520] group-hover:scale-110 transition-transform duration-300"></i>
+            <span class="group-hover:font-medium transition duration-300">+91 731 660 3000</span>
+          </li>
+          <!-- Email -->
+          <li class="flex items-center gap-3 group hover:text-[#daa520] transition duration-300">
+            <i class="fas fa-envelope text-[#daa520] group-hover:scale-110 transition-transform duration-300"></i>
+            <span class="group-hover:font-medium transition duration-300">sindhu@iiti.ac.in</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 4. Supported By + Funded By -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left gap-4">
+        <div class="flex flex-wrap gap-4 items-center justify-center lg:justify-start">
+          <a href="https://www.iiti.ac.in/" target="_blank">
+            <img src="IITI_Logo.png" class="h-24 hover:scale-110 transition-transform duration-300">
+          </a>
+          <a href="https://www.sindhology.org/" target="_blank">
+            <img src="IIS_Logo.png" class="bg-white rounded-full p-2 w-24 h-24 hover:scale-110 transition-transform duration-300">
+          </a>
+        </div>
+        <div class="mt-3 w-full">
+          <h3 class="text-white text-lg lg:text-xl font-serif font-semibold mb-1">Funded By</h3>
+          <a href="https://dst.gov.in/" target="_blank">
+            <img src="dst-logo1.jpg" class="h-24 hover:scale-110 transition-transform duration-300 mx-auto lg:mx-0">
+          </a>
+        </div>
+      </div>
+
+    </div> <!-- GRID END -->
+
+    <div class="text-center text-sm lg:text-base py-4 border-t border-[#3a2b22] font-sans">
+      © 2025 Sindhi Archive. All rights reserved — Designed with care at IIT Indore.
+    </div>
+
+  </div>
+</footer>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const menuToggle = document.getElementById("menuToggle");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  const joinBtn = document.getElementById("joinUsBtn");
+  const joinDropdown = document.getElementById("joinDropdown");
+  const joinArrow = document.getElementById("joinArrow");
+
+  // TOGGLE MOBILE MENU
+  menuToggle.addEventListener("click", function () {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  // TOGGLE JOIN US DROPDOWN
+  joinBtn.addEventListener("click", function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+
+    const isHidden = joinDropdown.classList.contains("hidden");
+
+    if (isHidden) {
+        joinDropdown.classList.remove("hidden");
+        joinDropdown.classList.remove("max-h-0");
+        joinDropdown.classList.add("max-h-40");
+    } else {
+        joinDropdown.classList.add("max-h-0");
+        setTimeout(() => joinDropdown.classList.add("hidden"), 300);
+        joinDropdown.classList.remove("max-h-40");
+    }
+
+    joinArrow.classList.toggle("rotate-180");
+  });
+
+});
+</script>
+
+
+
+</body>
+</html>

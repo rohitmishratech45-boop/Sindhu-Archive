@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sindhi Audio Book Collection</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fdf8f3;
+      color: #4b3b2a;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Merriweather', serif;
+    }
+
+    /* Book title color + hover effect */
+    .book-title {
+      color: #8a6b3c;
+      transition: all 0.3s ease;
+    }
+    .book-title:hover {
+      color: #a97c44;
+      text-shadow: 0 0 6px rgba(169, 124, 68, 0.4);
+    }
+
+    /* Pagination active color */
+    .active-page {
+      background-color: #e6d5b8;
+      color: #5b3a29;
+      font-weight: bold;
+    }
+
+    /* Fade-in animation */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .fade-in {
+      animation: fadeInUp 0.6s ease forwards;
+    }
+
+    /* Hover effect for book card */
+    .book-card {
+      transition: all 0.4s ease;
+      transform: scale(1);
+    }
+    .book-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(140, 110, 70, 0.25);
+      background-color: #fffdf8;
+    }
+
+    footer {
+      margin-top: auto;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="w-full border-b border-[#d9d2c1] bg-[#f8f3ea] text-[#6b4c2a]">
+
+  <!-- TOP BAR -->
+<div class="w-full bg-[#4c4a40] text-[#e8e4d9] text-base py-2 px-1">
+  
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+    <!-- LEFT SIDE -->
+    <div class="font-medium tracking-wide flex gap-2">
+
+  <!-- IIT Indore Link -->
+  <a href="https://www.iiti.ac.in/"
+     target="_blank"
+     class="relative group cursor-pointer outline-none focus:outline-none focus:ring-0">
+     
+    IIT Indore
+    <span class="absolute left-0 -bottom-0.5 w-0 h-[2px] bg-[#b8860b]
+                 group-hover:w-full transition-all duration-300"></span>
+  </a>
+
+  <span>|</span>
+
+  <!-- Digital Humanities Lab Link -->
+  <a href="https://dhlab.profiles.iiti.ac.in/"
+     target="_blank"
+     class="relative group cursor-pointer outline-none focus:outline-none focus:ring-0">
+     
+     Digital Humanities and Publishing Studies Research Group
+    <span class="absolute left-0 -bottom-0.5 w-0 h-[2px] bg-[#b8860b]
+                 group-hover:w-full transition-all duration-300"></span>
+  </a>
+
+</div>
+
+
+    <!-- RIGHT SIDE LANGUAGE SELECTOR -->
+    <div>
+      <select id="customTranslateSelect" 
+  class="bg-white text-black px-2 py-[2px] rounded border border-gray-300 text-xs h-7">
+  <option value="">Select Language</option>
+</select>
+
+
+    </div>
+
+  </div>
+</div>
+
+
+
+
+  <!-- MAIN HEADER -->
+  <div class="max-w-7xl mx-auto px-4 py-8 flex items-center justify-between">
+
+    <!-- LEFT TITLE -->
+   <div class="h-20 w-80 flex items-center">
+  <img src="Logo1.png" class="w-72 object-contain">
+</div>
+
+
+
+    <!-- RIGHT LOGO -->
+    <a href="https://www.iiti.ac.in/" target="_blank" class="focus:outline-none">
+  <img src="IITI_Logo.png"
+       class="h-32 w-auto object-contain cursor-pointer"
+       alt="IITI Logo">
+</a>
+  </div>
+  
+<!-- NAVBAR -->
+<nav class="w-full bg-[#eee8dc] border-t border-[#d9d2c1]">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <div class="flex items-center justify-between py-3">
+
+      <!-- LEFT SIDE (equal width as right side) -->
+      <div class="w-1/3"></div>
+
+      <!-- CENTER MENU (perfectly centered) -->
+      <ul class="flex items-center justify-center gap-10 
+                 text-[18px] text-[#6b4f2a] font-semibold flex-1">
+
+        <li>
+          <a href="index.html" class="relative group">
+            Home
+            <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+            group-hover:w-full transition-all duration-300"></span>
+          </a>
+        </li>
+        
+        <li>
+          <a href="audio book.html" class="relative group text-[#b8860b]">
+            Collection
+            <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+            group-hover:w-full transition-all duration-300"></span>
+          </a>
+        </li>
+
+      <li class="relative group">
+
+  <button class="flex items-center gap-2 relative">
+    People
+    <i class="fa fa-chevron-down text-sm transition duration-300 group-hover:rotate-180"></i>
+
+    <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+      group-hover:w-full transition-all duration-300"></span>
+  </button>
+
+  <!-- DROPDOWN MENU -->
+  <ul class="absolute hidden group-hover:block bg-[#eee8dc] text-[#6b4f2a]
+      shadow-lg rounded-lg py-3 w-52 top-8 left-1/2 -translate-x-1/2 z-50">
+
+    <li>
+      <a href="people.html"
+         class="block px-4 py-2 hover:bg-[#e3d6c2] transition">
+        Core Team
+      </a>
+    </li>
+
+    <li>
+      <a href="people.html"
+         class="block px-4 py-2 hover:bg-[#e3d6c2] transition">
+        Technical Team
+      </a>
+    </li>
+
+    <li>
+      <a href="people.html"
+         class="block px-4 py-2 hover:bg-[#e3d6c2] transition">
+        Expert Readers
+      </a>
+    </li>
+
+  </ul>
+
+</li>
+  
+
+        <li>
+  <a href="about.html" class="relative group whitespace-nowrap">
+    About Us
+    <span class="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#b8860b] 
+    group-hover:w-full transition-all duration-300"></span>
+  </a>
+</li>
+      </ul>
+
+      <!-- RIGHT SIDE (equal width as left) -->
+      <div class="flex items-center justify-end gap-4 w-1/3">
+
+        <!-- BIGGER SEARCH BAR -->
+        <div class="hidden md:flex items-center bg-white border border-[#c8bda7] 
+                    rounded-full overflow-hidden shadow-sm h-10">
+          <input 
+              type="text" 
+              placeholder="Search..."
+              class="px-4 text-sm text-[#6b6b6b] bg-white outline-none h-full w-56">
+          <button class="bg-[#a88653] hover:bg-[#937446] text-white px-5 h-full text-sm font-medium">
+            <i class="fa fa-search"></i>
+          </button>
+        </div>
+
+        <!-- MENU ICON -->
+        <button id="menuToggle" class="text-[#b48a54] text-3xl hover:text-[#866438] transition">
+          <i class="fa fa-bars"></i>
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- MOBILE MENU DROPDOWN -->
+<div id="mobileMenu" 
+     class="hidden border-t border-[#d6c7a9] p-5 transition-all duration-300 overflow-hidden
+            bg-[url('https://www.transparenttextures.com/patterns/old-wall.png')]
+            bg-repeat bg-[length:300px_300px] shadow-xl
+            text-[#3a2e21] font-[Spectral] text-[18px] leading-[1.55] tracking-wide">
+
+    <a href="mission.html" class="block py-2 font-semibold hover:text-[#b8860b] transition">
+        Mission
+    </a>
+
+    <a href="audio book.html" class="block py-2 font-semibold hover:text-[#b8860b] transition">
+        Browse Collection
+    </a>
+
+    <div class="mt-2">
+        <button id="joinUsBtn" 
+                class="flex items-center justify-between w-full py-2 font-semibold hover:text-[#b8860b] transition">
+            Join Us
+            <i id="joinArrow" class="fa fa-chevron-down text-sm transition-all"></i>
+        </button>
+
+        <div id="joinDropdown" class="hidden ml-4 mt-1 text-[17px]">
+            <a href="join us.html" class="block py-1 hover:text-[#b8860b] transition">Contribute as a Reader</a>
+            <a href="join us.html" class="block py-1 hover:text-[#b8860b] transition">Contribute as a Book</a>
+        </div>
+    </div>
+
+    <a href="contact us.html" class="block py-2 mt-2 font-semibold hover:text-[#b8860b] transition">
+        Contact Us
+    </a>
+</div>
+
+
+
+
+<script>
+  const menuToggle = document.getElementById("menuToggle");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  const joinBtn = document.getElementById("joinUsBtn");
+  const joinDropdown = document.getElementById("joinDropdown");
+  const joinArrow = document.getElementById("joinArrow");
+
+  // Toggle main menu
+  menuToggle.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  // Toggle Join Us dropdown
+  joinBtn.addEventListener("click", () => {
+    joinDropdown.classList.toggle("hidden");
+    joinArrow.classList.toggle("rotate-180");
+  });
+</script>
+
+
+
+</header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Browse Archive Section -->
+    <section id="archive" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-3">Browse the Archive</h2>
+        <p class="text-center text-[#6b5844] max-w-2xl mx-auto mb-12 leading-relaxed">
+          Discover the preserved <span class="font-semibold">Rare Sindhi Audio Books</span> — part of our cultural effort to safeguard Sindhi literary heritage.
+        </p>
+
+
+
+<!-- Search + Filters -->
+  <div class="bg-[#f9f2e4] rounded-xl p-6 mb-10 border border-[#d3c2a0] shadow-inner">
+    <div class="flex flex-col md:flex-row md:items-center gap-4">
+      <div class="relative flex-grow">
+        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+          <i class="fas fa-search text-[#b89b76]"></i>
+        </div>
+        <input type="text" placeholder="Search by title, author, or keywords..."
+          class="w-full pl-10 pr-4 py-3 border border-[#d3c2a0] rounded-lg focus:ring-2 focus:ring-[#c6a772] bg-[#fffaf3] text-[#4b3b2a] placeholder-[#b89b76]">
+      </div>
+
+      <div class="flex flex-wrap gap-2">
+        <select class="px-3 py-2 border border-[#d3c2a0] rounded-lg bg-[#fffaf3] text-sm text-[#4b3b2a]">
+          <option>All Authors</option>
+          <option>Hari Daryani Dilgir</option>
+          <option>Gobind Panjabi</option>
+          <option>Ram Panjwani</option>
+          <option>Kishinchand Bewas</option>
+          <option>Nirmaldas Gurbuxani</option>
+          <option>Shaikh Mohmad Ibrahim Khaleel</option>
+          <option>Gobind Bhatia</option>
+          <option>Nirmaldas Fatehchand</option>
+          <option>Behari Chhabriya (compiler)</option>
+          <option>Khanchand Shamdas Daryani</option>
+          <option>Kalidas</option>
+        </select>
+
+        <select class="px-3 py-2 border border-[#d3c2a0] rounded-lg bg-[#fffaf3] text-sm text-[#4b3b2a]">
+          <option>All Periods</option>
+          <option>Pre-18th Century</option>
+          <option>18th Century</option>
+          <option>19th Century</option>
+          <option>20th Century</option>
+        </select>
+
+        <select class="px-3 py-2 border border-[#d3c2a0] rounded-lg bg-[#fffaf3] text-sm text-[#4b3b2a]">
+          <option>All Genres</option>
+          <option>Poetry</option>
+          <option>Story Book</option>
+          <option>Biography</option>
+          <option>Life and Culture</option>
+          <option>Folklore</option>
+          <option>Essays</option>
+          <option>Historical</option>
+          <option>Poems</option>
+        </select>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Book Grid -->
+  <div id="bookGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"></div>
+
+  <!-- Pagination -->
+  <div class="flex justify-center mt-10">
+    <nav id="pagination" class="inline-flex rounded-md border border-[#d3c2a0] bg-[#f9f2e4]"></nav>
+  </div>
+</div>
+  </section>
+        <!-- Pagination -->
+        <div class="flex justify-center mt-10">
+          <nav id="pagination" class="inline-flex rounded-md border border-[#d3c2a0] bg-[#f9f2e4]"></nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Feedback Section -->
+<section class="py-16 bg-[#f7efe3] border-t border-[#d3c2a0]">
+  <div class="max-w-4xl mx-auto px-4">
+
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-[#4b3b2a]">
+      Share Your Feedback
+    </h2>
+
+    <p class="text-center text-[#6b5844] mb-10 max-w-2xl mx-auto leading-relaxed">
+      Your feedback helps us preserve, improve, and present the rare Sindhi literary heritage in a better way.
+    </p>
+
+    <form class="bg-[#f4e8d0] p-8 rounded-xl shadow-md border border-[#d3c2a0] space-y-6">
+
+
+      <!-- Name -->
+      <div>
+        <label class="block text-[#4b3b2a] font-semibold mb-2">Your Name</label>
+        <input type="text" placeholder="Enter your name"
+          class="w-full px-4 py-3 rounded-lg border border-[#d3c2a0] bg-[#fffdf8] focus:ring-2 focus:ring-[#c6a772] text-[#4b3b2a]">
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label class="block text-[#4b3b2a] font-semibold mb-2">Your Email</label>
+        <input type="email" placeholder="Enter your email"
+          class="w-full px-4 py-3 rounded-lg border border-[#d3c2a0] bg-[#fffdf8] focus:ring-2 focus:ring-[#c6a772] text-[#4b3b2a]">
+      </div>
+
+      <!-- Message -->
+      <div>
+        <label class="block text-[#4b3b2a] font-semibold mb-2">Your Feedback</label>
+        <textarea rows="5" placeholder="Write your feedback..."
+          class="w-full px-4 py-3 rounded-lg border border-[#d3c2a0] bg-[#fffdf8] focus:ring-2 focus:ring-[#c6a772] text-[#4b3b2a]"></textarea>
+      </div>
+
+      <!-- Submit button -->
+      <div class="text-center">
+        <button
+  type="submit"
+  class="px-8 py-3 bg-[#3d2f20] text-white rounded-lg text-lg shadow-lg hover:bg-[#5c4937] transition">
+  Submit Feedback
+</button>
+
+
+      </div>
+
+    </form>
+  </div>
+</section>
+
+  <!-- Footer -->
+<!-- FOOTER -->
+<footer class="relative bg-[#2c1810] text-[#f5f5dc] pt-12 pb-8"
+        style="background-image: url('parchment_texture.jpg'); background-size: cover; background-repeat: no-repeat; background-attachment: fixed;">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+
+      <!-- 1. Project Logo + Description -->
+      <div class="flex flex-col items-center sm:items-start text-center sm:text-left">
+        <img src="Logo1.png" alt="Sindhu Logo" class="w-52 h-auto mb-2"> <!-- Logo big, height auto -->
+
+        <p class="text-[#d9c8b0] mt-1 leading-tight">
+  Dedicated to preserving and promoting Sindhi language and literature through digital audio preservation.
+</p>
+
+        <div class="flex space-x-4 text-xl">
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-[#f5f5dc] hover:text-[#daa520] transition duration-300"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- 2. Quick Links -->
+<div>
+  <h3 class="text-white text-lg lg:text-xl font-serif font-semibold mb-3">Quick Links</h3>
+  <ul class="space-y-2 font-serif text-base lg:text-lg">
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="about.html" class="hover:text-[#daa520] transition duration-300">About Project</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="audio book.html" class="hover:text-[#daa520] transition duration-300">Featured Books</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="audio book.html" class="hover:text-[#daa520] transition duration-300">Browse Archive</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="people.html" class="hover:text-[#daa520] transition duration-300">Contributors</a>
+    </li>
+    <li class="relative border-b border-[#b8860b] border-opacity-30 pb-1">
+      <a href="#" class="hover:text-[#daa520] transition duration-300">FAQ</a>
+    </li>
+  </ul>
+</div>
+
+
+      <!-- 3. Contact Us -->
+      <div>
+        <h3 class="text-white text-lg lg:text-xl font-serif font-semibold mb-3">Contact Us</h3>
+        <ul class="space-y-3 font-serif text-base lg:text-lg leading-relaxed text-[#d9c8b0]">
+          <!-- Location -->
+          <li class="flex items-start gap-3 group hover:text-[#daa520] transition duration-300">
+            <i class="fas fa-map-marker-alt mt-1 text-[#daa520] group-hover:scale-110 transition-transform duration-300"></i>
+            <span class="group-hover:font-medium transition duration-300">
+              Department of Humanities, IIT Indore, Khandwa Road, Simrol, Indore 453552, INDIA
+            </span>
+          </li>
+          <!-- Phone -->
+          <li class="flex items-center gap-3 group hover:text-[#daa520] transition duration-300">
+            <i class="fas fa-phone-alt text-[#daa520] group-hover:scale-110 transition-transform duration-300"></i>
+            <span class="group-hover:font-medium transition duration-300">+91 731 660 3000</span>
+          </li>
+          <!-- Email -->
+          <li class="flex items-center gap-3 group hover:text-[#daa520] transition duration-300">
+            <i class="fas fa-envelope text-[#daa520] group-hover:scale-110 transition-transform duration-300"></i>
+            <span class="group-hover:font-medium transition duration-300">sindhu@iiti.ac.in</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 4. Supported By + Funded By -->
+      <div class="flex flex-col items-center lg:items-start text-center lg:text-left gap-4">
+        <div class="flex flex-wrap gap-4 items-center justify-center lg:justify-start">
+          <a href="https://www.iiti.ac.in/" target="_blank">
+            <img src="IITI_Logo.png" class="h-24 hover:scale-110 transition-transform duration-300">
+          </a>
+          <a href="https://www.sindhology.org/" target="_blank">
+            <img src="IIS_Logo.png" class="bg-white rounded-full p-2 w-24 h-24 hover:scale-110 transition-transform duration-300">
+          </a>
+        </div>
+        <div class="mt-3 w-full">
+          <h3 class="text-white text-lg lg:text-xl font-serif font-semibold mb-1">Funded By</h3>
+          <a href="https://dst.gov.in/" target="_blank">
+            <img src="dst-logo1.jpg" class="h-24 hover:scale-110 transition-transform duration-300 mx-auto lg:mx-0">
+          </a>
+        </div>
+      </div>
+
+    </div> <!-- GRID END -->
+
+    <div class="text-center text-sm lg:text-base py-4 border-t border-[#3a2b22] font-sans">
+      © 2025 Sindhi Archive. All rights reserved — Designed with care at IIT Indore.
+    </div>
+
+  </div>
+</footer>
+
+  <!-- Script -->
+  <script>
+    const books = [
+      { title: "Koda", author: "Hari Daryani Dilgir", img: "book image/Koda(1942).png", year: "1942" },
+      { title: "Sind Jaa Soormaa", author: "Dwarka Prasad Sharma", img: "book image/Sind Jaa Soormaa.png", year: "1942" },
+      { title: "Warqa", author: "Govind Bhatia", img: "book image/Warqa (1940).png", year: "1940" },
+      { title: "Sindhi Kahaanyoon", author: "Behari Chhabriya", img: "book image/Sindhi Kahaanyoon (1947).png", year: "1947" },
+      { title: "Moomal Raano", author: "Ram Panjwani", img: "book image/Moomal Raano (1941).png", year: "1941" },
+      { title: "Guroo Nanik Jeewan Kavita", author: "Kishinchand Bewas", img: "book image/Guroo Nanik Jeewan Kavita (1941 - 2nd Ed).png", year: "1941" },
+      { title: "Saadhoo Navalraai", author: "Nirmaldas Gurbuxani", img: "book image/Saadhoo Navalraai (1940 2nd Ed).png", year: "1940" },
+      { title: "Keswaneea Jee Kasautee", author: "Shaikh Mohmad Ibrahim Khaleel", img: "book image/Keswaneea Jee Kasautee (1947).png", year: "1947" },
+      { title: "Daluraai Jee Nagree", author: "Nirmaldas Fatehchand", img: "book image/Daluraai Jee Nagree (1944).png", year: "1944" },
+      { title: "Bukh Jo Shikaar", author: "Khanchand Shamdas Daryani", img: "book image/Bukh Jo Shikaar (1932).png", year: "1932" },
+      { title: "Aamilan Jo Ahiwaal", author: "Bherumal Meharchand Advani", img: "book image/Aamilan Jo Ahiwaal (1919).png", year: "1919" },
+      { title: "Gothaanee Chahira", author: "Naraindas Ratanmal Malkani", img: "book image/Gothaanee Chahira - 2 ( - 1st Ed.).png", year: "N/A" },
+      { title: "Mahaatmaa Saan Ke Gaalhiyoon", author: "Naraindas Ratanmal Malkani", img: "book image/Mahaatmaa Saan Ke Gaalhiyoon (1935).png", year: "1935" },
+      { title: "Kumar Sambhav", author: "Kalidas", img: "book image/Kumar Sambhav (1926).png", year: "1926" },
+      { title: "Preet Jaa Geet", author: "Rabindra Nath Tagore", img: "book image/Preet Jaa Geet (1940).png", year: "1940" },
+      { title: "August Inqlaab", author: "Behari Chhabriya", img: "book image/August Inqlaab.png", year: "1942" }
+    ];
+
+    const booksPerPage = 4;
+    const totalPages = Math.ceil(books.length / booksPerPage);
+    let currentPage = 1;
+
+    function displayBooks(page) {
+      const start = (page - 1) * booksPerPage;
+      const end = start + booksPerPage;
+      const bookGrid = document.getElementById("bookGrid");
+
+      bookGrid.innerHTML = books.slice(start, end).map(book => `
+        <div class="fade-in book-card bg-[#fffaf3] rounded-lg border border-[#d3c2a0] shadow-sm hover:shadow-md overflow-hidden">
+          <div class="h-60 w-full flex items-center justify-center bg-[#f7efe3] border-b border-[#d3c2a0]">
+            <img src="${book.img}" alt="${book.title}" class="max-h-56 object-contain">
+          </div>
+          <div class="p-4">
+            <h3 class="book-title font-bold mb-2 text-lg border-b border-[#e5d5b5] pb-1 text-center tracking-wide">${book.title}</h3>
+            <div class="flex justify-between items-center text-sm text-[#6b5844] italic">
+              <span>${book.author}</span>
+              <span class="text-[#7a6b56] not-italic">${book.year}</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      updatePagination();
+    }
+
+    function renderPagination() {
+      const pagination = document.getElementById("pagination");
+      pagination.innerHTML = `
+        <button id="prevPage" class="px-4 py-2 border-r border-[#d3c2a0] bg-[#fffaf3] rounded-l-md hover:bg-[#f5ede0] flex items-center">
+          <i class="fas fa-chevron-left mr-2 text-sm"></i> Previous
+        </button>
+      `;
+
+      for (let i = 1; i <= totalPages; i++) {
+        pagination.innerHTML += `
+          <button id="page${i}" class="px-4 py-2 border-r border-[#d3c2a0] bg-[#fffaf3] hover:bg-[#f5ede0]">${i}</button>
+        `;
+      }
+
+      pagination.innerHTML += `
+        <button id="nextPage" class="px-4 py-2 bg-[#fffaf3] rounded-r-md hover:bg-[#f5ede0] flex items-center">
+          Next <i class="fas fa-chevron-right ml-2 text-sm"></i>
+        </button>
+      `;
+
+      document.getElementById("prevPage").addEventListener("click", () => {
+        if (currentPage > 1) changePage(currentPage - 1);
+      });
+
+      document.getElementById("nextPage").addEventListener("click", () => {
+        if (currentPage < totalPages) changePage(currentPage + 1);
+      });
+
+      for (let i = 1; i <= totalPages; i++) {
+        document.getElementById(`page${i}`).addEventListener("click", () => changePage(i));
+      }
+    }
+
+    function updatePagination() {
+      for (let i = 1; i <= totalPages; i++) {
+        const btn = document.getElementById(`page${i}`);
+        if (!btn) continue;
+        if (i === currentPage) {
+          btn.classList.add("active-page");
+        } else {
+          btn.classList.remove("active-page");
+        }
+      }
+    }
+
+    function changePage(page) {
+      if (page >= 1 && page <= totalPages) {
+        currentPage = page;
+        displayBooks(page);
+      }
+    }
+
+    renderPagination();
+    displayBooks(1);
+  </script>
+
+
+
+
+<!-- GOOGLE TRANSLATE HIDDEN CONTAINER -->
+<div id="google_translate_element" style="display:none;"></div>
+
+<script>
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        autoDisplay: false
+    }, 'google_translate_element');
+
+    // Wait for Google Translate to load
+    setTimeout(() => {
+        const googleSelect = document.querySelector(".goog-te-combo");
+        const customSelect = document.getElementById("customTranslateSelect");
+
+        if (googleSelect) {
+            // Copy all google languages into your custom dropdown
+            googleSelect.querySelectorAll("option").forEach(opt => {
+                if (opt.value !== "") {
+                    const newOpt = document.createElement("option");
+                    newOpt.value = opt.value;
+                    newOpt.textContent = opt.textContent;
+                    customSelect.appendChild(newOpt);
+                }
+            });
+
+            // Custom dropdown change → Google translate
+            customSelect.addEventListener("change", () => {
+                googleSelect.value = customSelect.value;
+                googleSelect.dispatchEvent(new Event("change"));
+            });
+        }
+    }, 2000);
+}
+</script>
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+
+
+</body>
+</html>
